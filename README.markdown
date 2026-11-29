@@ -18,7 +18,7 @@ require_once 'libFetLife/FetLife.php';
 $FL = new FetLifeUser('username', 'password');
 ```
 
-You can optionally instruct `libFetLife` to use a proxy instead of making direction connections to FetLife.com:
+You can optionally instruct `libFetLife` to use a proxy instead of making direct connections to FetLife.com:
 
 ```php
 $FL->connection->setProxy('example.proxy.com:9050', CURLPROXY_SOCKS5); // Optional.
